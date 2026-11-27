@@ -1,0 +1,21 @@
+=== CONTROLE DE PEDIDOS ===
+1 - Adicionar pedido
+2 - Listar pedidos
+3 - Sair
+
+Escolha uma opção: 1
+Nome do cliente: Cliente Exemplo
+Produto: Cartão de visita
+Quantidade: 1000
+
+Pedido adicionado com sucesso!
+
+=== CONTROLE DE PEDIDOS ===
+1 - Adicionar pedido
+2 - Listar pedidos
+3 - Sair
+
+Escolha uma opção: 2
+
+--- PEDIDOS CADASTRADOS ---
+1. Cliente: Cliente Exemplo | Produto: Cartão de visita | Quantidade: 1000
